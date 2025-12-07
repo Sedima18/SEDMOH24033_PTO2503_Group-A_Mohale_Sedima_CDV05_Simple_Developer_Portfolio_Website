@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sedima Mohale — Frontend Developer. Portfolio showcasing projects, skills and contact details." />
+  <title>Sedima Mohale | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <meta name="author" content="Sedima Mohale" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="#">Sedima Mohale</a>
+      <nav class="nav" id="mainNav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <h1>Hi — I’m <span class="accent">Sedima</span>, a Frontend Developer</h1>
+        <p>I build clean, responsive web interfaces using modern HTML, CSS, and JavaScript. I enjoy turning designs into accessible, user-friendly apps.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>I’m a frontend developer focused on accessible, responsive design and clean code. I enjoy learning new libraries and improving UI/UX through small, iterative changes.</p>
+          <p><strong>Primary skills:</strong></p>
+          <ul class="skills">
+            <li>HTML5 • CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React (basics)</li>
+            <li>Git & GitHub</li>
+            <li>Responsive Layouts & Accessibility</li>
+          </ul>
+        </div>
+
+        <div class="skill-cards">
+          <div class="card">
+            <h3>Design</h3>
+            <p>Clean, modern UI with attention to spacing and typography.</p>
+          </div>
+          <div class="card">
+            <h3>Performance</h3>
+            <p>Optimised assets, semantic markup and lightweight scripts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2>Projects</h2>
+      <p class="muted">Selected works — click to view repository or live demo.</p>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-body">
+            <h3>Blackjack game</h3>
+            <p class="proj-desc">A simple and fun Blackjack card game built using HTML, CSS, and JavaScript. Includes card drawing, scoring, dealer logic, and win/lose conditions.</p>
+            <p class="proj-tech"><strong>Tech:</strong> HTML, CSS, JavaScript (Vanilla)</p>
+            <div class="proj-links">
+              <a href="https://sedmoh-24033-pto-2502-group-a-sedim-three.vercel.app/" target="_blank">Live demo</a>
+              <a href="https://github.com/Sedima18/Module_9R_SEDMOH24033_PT2409_Group-A_Sedima-Mohale_SDF09_R" target="_blank">github</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body">
+            <h3>Kanban Board</h3>
+            <p class="proj-desc">A vanilla JavaScript kanban board with persistent localStorage, add/remove tasks, and responsive layout.</p>
+            <p class="proj-tech"><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+            <div class="proj-links">
+              <a href="https://boisterous-cocada-c6de29.netlify.app/" target="_blank">Live demo</a>
+              <a href="ttps://github.com/Sedima18/SEDMOH24033_PTO2503_Group-A_Mohale-Sedima_JSL-2025-Portfolio-Piece" target="_blank">github</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="view-more">
+        <a href="#" target="_blank" class="btn">View more on GitHub</a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p>Interested in collaborating or want to say hi? Send me a message.</p>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:sedimamohale18@gmail.com">sedimamohale18@gmail.com</a></li>
+            <li><i class="fab fa-github"></i> <a href="#" target="_blank">https://github.com/Sedima18</a></li>
+            <li><i class="fab fa-linkedin"></i> <a href="#" target="_blank">https://www.linkedin.com/in/sedima-mohale-0a588132b/</a></li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form" action="#" method="post">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn">Send</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> Sedima Mohale </p>
+      <div class="s
